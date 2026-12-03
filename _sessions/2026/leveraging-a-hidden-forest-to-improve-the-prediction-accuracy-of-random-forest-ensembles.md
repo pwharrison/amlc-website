@@ -2,7 +2,7 @@
 layout: session-2026
 title: "Leveraging a Hidden Forest to Improve the Prediction Accuracy of Random Forest Ensembles"
 permalink: /2026/sessions/leveraging-a-hidden-forest-to-improve-the-prediction-accuracy-of-random-forest-ensembles/
-youtube_id: 1vb4RIAPQpQ
+youtube_id:
 ---
 
 # Leveraging a Hidden Forest to Improve the Prediction Accuracy of Random Forest Ensembles
