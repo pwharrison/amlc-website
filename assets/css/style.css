@@ -512,6 +512,20 @@ section h2 {
     gap: var(--spacing-xl);
 }
 
+/* Four cards can't fit on one row, so lay them out 2x2 instead of 3 + 1,
+   capped at the About text's width so the cards don't stretch too wide */
+.highlights-grid--four {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (min-width: 769px) {
+    .highlights-grid--four {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 .highlight-item {
     background-color: var(--bg-primary);
     padding: var(--spacing-xl);

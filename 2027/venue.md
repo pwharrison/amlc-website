@@ -11,8 +11,9 @@ year: 2027
   <img src="{{ '/assets/images/blue-ridge.jpg' | relative_url }}" alt="A view of the Blue Ridge Mountains">
 </div>
 
-The 2027 Applied Machine Learning Conference will take place in **Charlottesville, Virginia**. The conference's two venues are:
+The 2027 Applied Machine Learning Conference will take place in **Charlottesville, Virginia**. The conference's three venues are:
 
+- The **Irving Theater**, a state-of-the-art auditorium in the CODE Building in Downtown Charlottesville
 - The **Violet Crown Cinema**, an upscale cinema located on Charlottesville's Historic Downtown Mall
 - The **UVA School of Data Science**, on the grounds of the University of Virginia
 
@@ -26,7 +27,7 @@ Alternative airports include **Richmond International Airport (RIC)** and **Wash
 
 ### By Train
 
-Amtrak serves Charlottesville on multiple routes, including the Northeast Regional line from Washington, DC, New York City, and other major East Coast metros. The station is located in the center of town, approximately a 10-minute walk from the Violet Crown Cinema.
+Amtrak serves Charlottesville on multiple routes, including the Northeast Regional line from Washington, DC, New York City, and other major East Coast metros. The station is located in the center of town, approximately a 10-minute walk from both the CODE Building and the Violet Crown Cinema.
 
 ### By Car
 

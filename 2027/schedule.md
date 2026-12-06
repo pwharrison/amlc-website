@@ -22,18 +22,26 @@ Enter your email address below to receive an announcement when the conference sc
 </div>
 
 
-## Friday, April 16, 2027: Keynotes & Talks
+## Thursday, April 15: AI for Business Summit
+
+<div class="content-image">
+  <img src="{{ '/assets/images/2027/venue-code-building.jpg' | relative_url }}" alt="The CODE Building in Charlottesville">
+</div>
+
+The conference opens with the AI for Business Summit, a full-day, single-track event aimed primarily at leaders, managers, and professionals navigating what modern AI capabilities mean for their business and how to implement these technologies effectively and responsibly in their organizations. The summit will take place at the Irving Theater, a state-of-the-art auditorium in the CODE Building in Downtown Charlottesville.
+
+## Friday, April 16: Technical Talks
 
 <div class="content-image">
   <img src="{{ '/assets/images/2027/cfp-talks.jpg' | relative_url }}" alt="Talks at the Violet Crown Cinema">
 </div>
 
-The first day of the conference will feature keynote presentations, multiple tracks of 30-minute talks, lightning talks, ample networking opportunities, and sponsor exhibitions at the Violet Crown Cinema in Downtown Charlottesville.
+Friday will feature keynote presentations, multiple tracks of 30-minute technical talks, lightning talks, ample networking opportunities, and sponsor exhibitions at the Violet Crown Cinema in Downtown Charlottesville.
 
-## Saturday, April 17, 2027: Workshops
+## Saturday, April 17: Workshops
 
 <div class="content-image">
   <img src="{{ '/assets/images/2027/cfp-workshops.jpg' | relative_url }}" alt="Workshops at UVA School of Data Science">
 </div>
 
-The second day will feature multiple tracks of practical, 90-minute workshops at the School of Data Science at the University of Virginia.
+Saturday will feature multiple tracks of practical, 90-minute workshops at the School of Data Science at the University of Virginia.
