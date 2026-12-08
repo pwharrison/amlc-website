@@ -58,4 +58,18 @@ Have questions? Contact us at <a href="mailto:sponsorship@appliedml.us">sponsors
 
 <p class="sponsorship-note"><em>The AMLC is an independent event, organized by and for data science, AI, and machine learning researchers and practitioners. Our sponsors are essential partners in making the event possible.</em></p>
 
+<div class="sponsors">
+  <div class="container">
+    <h2>Thank You to Our Sponsors</h2>
+    <h3>Diamond</h3>
+    <div class="sponsor-logos sponsor-tier-diamond">
+      <div class="sponsor-item">
+        <img src="{{ '/assets/images/sponsor-uva-data-science.svg' | relative_url }}" alt="UVA Data Science">
+        <span class="sponsor-label">Event Host</span>
+      </div>
+      <img src="{{ '/assets/images/sponsor-sp-global.svg' | relative_url }}" alt="S&P Global">
+    </div>
+  </div>
+</div>
+
 <script async src="https://eomail5.com/form/15af8fb8-dabb-11f1-a115-5b49a500fd76.js" data-form="15af8fb8-dabb-11f1-a115-5b49a500fd76"></script>
